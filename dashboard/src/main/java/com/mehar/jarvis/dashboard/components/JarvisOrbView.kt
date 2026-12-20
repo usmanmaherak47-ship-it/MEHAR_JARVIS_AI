@@ -3,7 +3,6 @@ package com.mehar.jarvis.dashboard.components
 import android.annotation.SuppressLint
 import android.graphics.Color as AndroidColor
 import android.webkit.RenderProcessGoneDetail
-import android.webkit.WebResourceError
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebSettings
@@ -50,6 +49,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
+import androidx.webkit.WebResourceErrorCompat
 import androidx.webkit.WebViewAssetLoader
 import androidx.webkit.WebViewClientCompat
 import com.mehar.jarvis.dashboard.OrbState
@@ -152,7 +152,7 @@ fun JarvisOrbView(
                             override fun onReceivedError(
                                 view: WebView,
                                 request: WebResourceRequest,
-                                error: WebResourceError
+                                error: WebResourceErrorCompat
                             ) {
                                 if (request.isForMainFrame) {
                                     isLoading = false

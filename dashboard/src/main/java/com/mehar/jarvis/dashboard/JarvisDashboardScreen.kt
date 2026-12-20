@@ -56,7 +56,6 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -284,6 +283,7 @@ fun JarvisDashboardContent(
                     }
                 ) { innerPadding ->
                     val useLabeledSidebar = maxWidth >= 740.dp
+                    val sidebarWidth = (maxWidth * 0.19f).coerceIn(140.dp, 184.dp)
                     Row(
                         modifier = Modifier
                             .fillMaxSize()
@@ -296,7 +296,7 @@ fun JarvisDashboardContent(
                                 onSelectRoute = navigateToRoute,
                                 modifier = Modifier
                                     .padding(start = 8.dp, top = 4.dp, bottom = 6.dp)
-                                    .width((maxWidth * 0.19f).coerceIn(140.dp, 184.dp))
+                                    .width(sidebarWidth)
                                     .fillMaxHeight(),
                                 compact = true,
                                 browserPanelActive = showSideBrowser &&
@@ -977,13 +977,6 @@ private fun AboutDialog(
     )
 }
 
-@Preview(name = "Phone 360x640", widthDp = 360, heightDp = 640, showBackground = true)
-@Preview(name = "Phone 375x812", widthDp = 375, heightDp = 812, showBackground = true)
-@Preview(name = "Phone 390x844", widthDp = 390, heightDp = 844, showBackground = true)
-@Preview(name = "Phone 412x915", widthDp = 412, heightDp = 915, showBackground = true)
-@Preview(name = "Landscape Phone 800x360", widthDp = 800, heightDp = 360, showBackground = true)
-@Preview(name = "Tablet 1024x768", widthDp = 1024, heightDp = 768, showBackground = true)
-@Preview(name = "Tablet Landscape 1365x768", widthDp = 1365, heightDp = 768, showBackground = true)
 @Composable
 private fun JarvisDashboardResponsivePreview() {
     MeharJarvisTheme {
