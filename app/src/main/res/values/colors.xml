@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cosmic_bg">#050816</color>
+    <color name="cosmic_surface">#0F1738</color>
+    <color name="neon_cyan">#00E5FF</color>
+    <color name="neon_purple">#7C3AED</color>
+    <color name="neon_magenta">#EC4899</color>
+    <color name="status_online">#22C55E</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="ic_launcher_background">#050816</color>
+    <color name="bg_input">#0F1738</color>
+    <color name="border_subtle">#1E2A5A</color>
+    <color name="primary_cyan">#00E5FF</color>
+    <color name="text_subtle">#94A3B8</color>
+    <color name="naira_red_bright">#00E5FF</color>
+    <color name="naira_text_pink">#EC4899</color>
+    <color name="naira_text_muted">#94A3B8</color>
+</resources>
